@@ -13,7 +13,7 @@ const Farmers = () => {
     },
     {
       id: 2,
-      name: "Saindla Srinivas",
+      name: "Saindla Chintu",
       village: "Beerpur",
       crop: "Sun Flower",
       image:
